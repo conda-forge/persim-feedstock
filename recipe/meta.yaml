@@ -1,6 +1,6 @@
 {% set name = "persim" %}
-{% set version = "0.4.2" %}
-{% set sha256 = "c4b7940d44f680a9be5b7cf7e7f727c7be00448bbd56429ef94244c8e0d69906" %}
+{% set version = "0.4.3" %}
+{% set sha256 = "f0c0de3fca45ff0ed0013a2241f04bf3cd837dfec1b55a4afb19189b201f515e" %}
 
 package:
   name: {{ name|lower }}
